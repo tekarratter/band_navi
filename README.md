@@ -1,5 +1,7 @@
 # Band_Navi
 
+![Band_Navi trên Maimo Watch R, Samsung Galaxy Gear Fit và Huawei Band 9](docs/band-navi.png)
+
 Đưa chỉ đường từng chặng của Google Maps từ điện thoại Android lên vòng tay và đồng hồ.
 App đọc thông báo dẫn đường của Google Maps rồi gửi hướng rẽ, khoảng cách và tên đường.
 
@@ -10,6 +12,19 @@ App đọc thông báo dẫn đường của Google Maps rồi gửi hướng r�
 | Huawei Band 9 | Chữ và mũi tên; hình vẽ và bản đồ bằng ký tự (thử nghiệm ★) | Huawei Health |
 
 Đã thử trên Galaxy Note 8 (Android 9). Chưa kiểm chứng đầy đủ trên đường thật: luôn nhìn đường trước.
+
+## Gear Fit: màn ngang và màn dọc
+
+![Hình động: chỉ đường trên Gear Fit đổi lần lượt năm hướng](docs/gear-fit.svg)
+
+Hình minh họa theo bản thiết kế; màn hình thật khác đôi chút về màu và cỡ chữ.
+
+## Giao diện
+
+![Màn hình app khi chọn từng thiết bị](docs/ung-dung.png)
+
+Chọn thiết bị ở trên cùng, xem trước đúng nội dung sẽ gửi, rồi bấm gửi thử. Hình Gear Fit là hình app thật sự gửi
+sang; Watch R và Band 9 là hình mô phỏng theo màn hình thật.
 
 ## Build
 
