@@ -1,0 +1,360 @@
+left|150 m|Lê Lợi
+ maimo ⬅⬅⬅ 150 m / Rẽ trái vào Lê Lợi
+ gear 150 m - Lê Lợi
+ tall 150 m Lê Lợi
+left|150 m|Nguyễn Trường Tộ
+ maimo ⬅⬅⬅ 150 m / Rẽ trái vào Nguyễn Trường Tộ
+ gear 150 m - N.Trường Tộ
+ tall 150 m Ng. Trường Tộ
+left|150 m|Cách Mạng Tháng Tám
+ maimo ⬅⬅⬅ 150 m / Rẽ trái vào Cách Mạng Tháng Tám
+ gear 150 m - C.M.T.Tám
+ tall 150 m Cách Mạng Tháng Tám
+left|150 m|Đường Nguyễn Thị Minh Khai
+ maimo ⬅⬅⬅ 150 m / Rẽ trái vào Đường Nguyễn Thị Minh Khai
+ gear 150 m - N.T.M.Khai
+ tall 150 m Ng. Thị Minh Khai
+left|150 m|
+ maimo ⬅⬅⬅ 150 m / Rẽ trái vào 
+ gear 150 m - 
+ tall 150 m 
+left|1,2 km|Lê Lợi
+ maimo ⬅⬅⬅ 1,2 km / Rẽ trái vào Lê Lợi
+ gear 1,2 km - Lê Lợi
+ tall 1,2 km Lê Lợi
+left|1,2 km|Nguyễn Trường Tộ
+ maimo ⬅⬅⬅ 1,2 km / Rẽ trái vào Nguyễn Trường Tộ
+ gear 1,2 km - N.T.Tộ
+ tall 1,2 km Ng. Trường Tộ
+left|1,2 km|Cách Mạng Tháng Tám
+ maimo ⬅⬅⬅ 1,2 km / Rẽ trái vào Cách Mạng Tháng Tám
+ gear 1,2 km - C.M.T.Tám
+ tall 1,2 km Cách Mạng Tháng Tám
+left|1,2 km|Đường Nguyễn Thị Minh Khai
+ maimo ⬅⬅⬅ 1,2 km / Rẽ trái vào Đường Nguyễn Thị Minh Khai
+ gear 1,2 km - N.T.M.Khai
+ tall 1,2 km Ng. Thị Minh Khai
+left|1,2 km|
+ maimo ⬅⬅⬅ 1,2 km / Rẽ trái vào 
+ gear 1,2 km - 
+ tall 1,2 km 
+left||Lê Lợi
+ maimo ⬅⬅⬅ Lê Lợi / Lê Lợi
+ gear Lê Lợi
+ tall Lê Lợi
+left||Nguyễn Trường Tộ
+ maimo ⬅⬅⬅ Nguyễn Trường Tộ / Nguyễn Trường Tộ
+ gear Nguyễn Trường Tộ
+ tall Ng. Trường Tộ
+left||Cách Mạng Tháng Tám
+ maimo ⬅⬅⬅ Cách Mạng Tháng Tám / Cách Mạng Tháng Tám
+ gear Cách Mạng Tháng Tám
+ tall Cách Mạng Tháng Tám
+left||Đường Nguyễn Thị Minh Khai
+ maimo ⬅⬅⬅ Đường Nguyễn Thị Minh Khai / Đường Nguyễn Thị Minh Khai
+ gear N.Thị Minh Khai
+ tall Ng. Thị Minh Khai
+left||
+ maimo ⬅⬅⬅ / 
+ gear 
+ tall 
+right|150 m|Lê Lợi
+ maimo ➡➡➡ 150 m / Rẽ phải vào Lê Lợi
+ gear 150 m - Lê Lợi
+ tall 150 m Lê Lợi
+right|150 m|Nguyễn Trường Tộ
+ maimo ➡➡➡ 150 m / Rẽ phải vào Nguyễn Trường Tộ
+ gear 150 m - N.Trường Tộ
+ tall 150 m Ng. Trường Tộ
+right|150 m|Cách Mạng Tháng Tám
+ maimo ➡➡➡ 150 m / Rẽ phải vào Cách Mạng Tháng Tám
+ gear 150 m - C.M.T.Tám
+ tall 150 m Cách Mạng Tháng Tám
+right|150 m|Đường Nguyễn Thị Minh Khai
+ maimo ➡➡➡ 150 m / Rẽ phải vào Đường Nguyễn Thị Minh Khai
+ gear 150 m - N.T.M.Khai
+ tall 150 m Ng. Thị Minh Khai
+right|150 m|
+ maimo ➡➡➡ 150 m / Rẽ phải vào 
+ gear 150 m - 
+ tall 150 m 
+right|1,2 km|Lê Lợi
+ maimo ➡➡➡ 1,2 km / Rẽ phải vào Lê Lợi
+ gear 1,2 km - Lê Lợi
+ tall 1,2 km Lê Lợi
+right|1,2 km|Nguyễn Trường Tộ
+ maimo ➡➡➡ 1,2 km / Rẽ phải vào Nguyễn Trường Tộ
+ gear 1,2 km - N.T.Tộ
+ tall 1,2 km Ng. Trường Tộ
+right|1,2 km|Cách Mạng Tháng Tám
+ maimo ➡➡➡ 1,2 km / Rẽ phải vào Cách Mạng Tháng Tám
+ gear 1,2 km - C.M.T.Tám
+ tall 1,2 km Cách Mạng Tháng Tám
+right|1,2 km|Đường Nguyễn Thị Minh Khai
+ maimo ➡➡➡ 1,2 km / Rẽ phải vào Đường Nguyễn Thị Minh Khai
+ gear 1,2 km - N.T.M.Khai
+ tall 1,2 km Ng. Thị Minh Khai
+right|1,2 km|
+ maimo ➡➡➡ 1,2 km / Rẽ phải vào 
+ gear 1,2 km - 
+ tall 1,2 km 
+right||Lê Lợi
+ maimo ➡➡➡ Lê Lợi / Lê Lợi
+ gear Lê Lợi
+ tall Lê Lợi
+right||Nguyễn Trường Tộ
+ maimo ➡➡➡ Nguyễn Trường Tộ / Nguyễn Trường Tộ
+ gear Nguyễn Trường Tộ
+ tall Ng. Trường Tộ
+right||Cách Mạng Tháng Tám
+ maimo ➡➡➡ Cách Mạng Tháng Tám / Cách Mạng Tháng Tám
+ gear Cách Mạng Tháng Tám
+ tall Cách Mạng Tháng Tám
+right||Đường Nguyễn Thị Minh Khai
+ maimo ➡➡➡ Đường Nguyễn Thị Minh Khai / Đường Nguyễn Thị Minh Khai
+ gear N.Thị Minh Khai
+ tall Ng. Thị Minh Khai
+right||
+ maimo ➡➡➡ / 
+ gear 
+ tall 
+straight|150 m|Lê Lợi
+ maimo ĐI THẲNG 150 m / Theo đường Lê Lợi
+ gear 150 m - Lê Lợi
+ tall 150 m Lê Lợi
+straight|150 m|Nguyễn Trường Tộ
+ maimo ĐI THẲNG 150 m / Theo đường Nguyễn Trường Tộ
+ gear 150 m - N.Trường Tộ
+ tall 150 m Ng. Trường Tộ
+straight|150 m|Cách Mạng Tháng Tám
+ maimo ĐI THẲNG 150 m / Theo đường Cách Mạng Tháng Tám
+ gear 150 m - C.M.T.Tám
+ tall 150 m Cách Mạng Tháng Tám
+straight|150 m|Đường Nguyễn Thị Minh Khai
+ maimo ĐI THẲNG 150 m / Theo Đường Nguyễn Thị Minh Khai
+ gear 150 m - N.T.M.Khai
+ tall 150 m Ng. Thị Minh Khai
+straight|150 m|
+ maimo ĐI THẲNG 150 m / Theo đường 
+ gear 150 m - 
+ tall 150 m 
+straight|1,2 km|Lê Lợi
+ maimo ĐI THẲNG 1,2 km / Theo đường Lê Lợi
+ gear 1,2 km - Lê Lợi
+ tall 1,2 km Lê Lợi
+straight|1,2 km|Nguyễn Trường Tộ
+ maimo ĐI THẲNG 1,2 km / Theo đường Nguyễn Trường Tộ
+ gear 1,2 km - N.T.Tộ
+ tall 1,2 km Ng. Trường Tộ
+straight|1,2 km|Cách Mạng Tháng Tám
+ maimo ĐI THẲNG 1,2 km / Theo đường Cách Mạng Tháng Tám
+ gear 1,2 km - C.M.T.Tám
+ tall 1,2 km Cách Mạng Tháng Tám
+straight|1,2 km|Đường Nguyễn Thị Minh Khai
+ maimo ĐI THẲNG 1,2 km / Theo Đường Nguyễn Thị Minh Khai
+ gear 1,2 km - N.T.M.Khai
+ tall 1,2 km Ng. Thị Minh Khai
+straight|1,2 km|
+ maimo ĐI THẲNG 1,2 km / Theo đường 
+ gear 1,2 km - 
+ tall 1,2 km 
+straight||Lê Lợi
+ maimo Lê Lợi / Lê Lợi
+ gear Lê Lợi
+ tall Lê Lợi
+straight||Nguyễn Trường Tộ
+ maimo Nguyễn Trường Tộ / Nguyễn Trường Tộ
+ gear Nguyễn Trường Tộ
+ tall Ng. Trường Tộ
+straight||Cách Mạng Tháng Tám
+ maimo Cách Mạng Tháng Tám / Cách Mạng Tháng Tám
+ gear Cách Mạng Tháng Tám
+ tall Cách Mạng Tháng Tám
+straight||Đường Nguyễn Thị Minh Khai
+ maimo Đường Nguyễn Thị Minh Khai / Đường Nguyễn Thị Minh Khai
+ gear N.Thị Minh Khai
+ tall Ng. Thị Minh Khai
+straight||
+ maimo  / 
+ gear 
+ tall 
+uturn|150 m|Lê Lợi
+ maimo QUAY ĐẦU 150 m / Trên đường Lê Lợi
+ gear 150 m - Lê Lợi
+ tall 150 m Lê Lợi
+uturn|150 m|Nguyễn Trường Tộ
+ maimo QUAY ĐẦU 150 m / Trên đường Nguyễn Trường Tộ
+ gear 150 m - N.Trường Tộ
+ tall 150 m Ng. Trường Tộ
+uturn|150 m|Cách Mạng Tháng Tám
+ maimo QUAY ĐẦU 150 m / Trên đường Cách Mạng Tháng Tám
+ gear 150 m - C.M.T.Tám
+ tall 150 m Cách Mạng Tháng Tám
+uturn|150 m|Đường Nguyễn Thị Minh Khai
+ maimo QUAY ĐẦU 150 m / Trên Đường Nguyễn Thị Minh Khai
+ gear 150 m - N.T.M.Khai
+ tall 150 m Ng. Thị Minh Khai
+uturn|150 m|
+ maimo QUAY ĐẦU 150 m / Trên đường 
+ gear 150 m - 
+ tall 150 m 
+uturn|1,2 km|Lê Lợi
+ maimo QUAY ĐẦU 1,2 km / Trên đường Lê Lợi
+ gear 1,2 km - Lê Lợi
+ tall 1,2 km Lê Lợi
+uturn|1,2 km|Nguyễn Trường Tộ
+ maimo QUAY ĐẦU 1,2 km / Trên đường Nguyễn Trường Tộ
+ gear 1,2 km - N.T.Tộ
+ tall 1,2 km Ng. Trường Tộ
+uturn|1,2 km|Cách Mạng Tháng Tám
+ maimo QUAY ĐẦU 1,2 km / Trên đường Cách Mạng Tháng Tám
+ gear 1,2 km - C.M.T.Tám
+ tall 1,2 km Cách Mạng Tháng Tám
+uturn|1,2 km|Đường Nguyễn Thị Minh Khai
+ maimo QUAY ĐẦU 1,2 km / Trên Đường Nguyễn Thị Minh Khai
+ gear 1,2 km - N.T.M.Khai
+ tall 1,2 km Ng. Thị Minh Khai
+uturn|1,2 km|
+ maimo QUAY ĐẦU 1,2 km / Trên đường 
+ gear 1,2 km - 
+ tall 1,2 km 
+uturn||Lê Lợi
+ maimo Lê Lợi / Lê Lợi
+ gear Lê Lợi
+ tall Lê Lợi
+uturn||Nguyễn Trường Tộ
+ maimo Nguyễn Trường Tộ / Nguyễn Trường Tộ
+ gear Nguyễn Trường Tộ
+ tall Ng. Trường Tộ
+uturn||Cách Mạng Tháng Tám
+ maimo Cách Mạng Tháng Tám / Cách Mạng Tháng Tám
+ gear Cách Mạng Tháng Tám
+ tall Cách Mạng Tháng Tám
+uturn||Đường Nguyễn Thị Minh Khai
+ maimo Đường Nguyễn Thị Minh Khai / Đường Nguyễn Thị Minh Khai
+ gear N.Thị Minh Khai
+ tall Ng. Thị Minh Khai
+uturn||
+ maimo  / 
+ gear 
+ tall 
+arrived|150 m|Lê Lợi
+ maimo ĐÍCH ĐẾN / Đã đến Lê Lợi
+ gear Đích đến
+ tall Đích đến
+arrived|150 m|Nguyễn Trường Tộ
+ maimo ĐÍCH ĐẾN / Đã đến Nguyễn Trường Tộ
+ gear Đích đến
+ tall Đích đến
+arrived|150 m|Cách Mạng Tháng Tám
+ maimo ĐÍCH ĐẾN / Đã đến Cách Mạng Tháng Tám
+ gear Đích đến
+ tall Đích đến
+arrived|150 m|Đường Nguyễn Thị Minh Khai
+ maimo ĐÍCH ĐẾN / Đã đến Đường Nguyễn Thị Minh Khai
+ gear Đích đến
+ tall Đích đến
+arrived|150 m|
+ maimo ĐÍCH ĐẾN / Đã đến 
+ gear Đích đến
+ tall Đích đến
+arrived|1,2 km|Lê Lợi
+ maimo ĐÍCH ĐẾN / Đã đến Lê Lợi
+ gear Đích đến
+ tall Đích đến
+arrived|1,2 km|Nguyễn Trường Tộ
+ maimo ĐÍCH ĐẾN / Đã đến Nguyễn Trường Tộ
+ gear Đích đến
+ tall Đích đến
+arrived|1,2 km|Cách Mạng Tháng Tám
+ maimo ĐÍCH ĐẾN / Đã đến Cách Mạng Tháng Tám
+ gear Đích đến
+ tall Đích đến
+arrived|1,2 km|Đường Nguyễn Thị Minh Khai
+ maimo ĐÍCH ĐẾN / Đã đến Đường Nguyễn Thị Minh Khai
+ gear Đích đến
+ tall Đích đến
+arrived|1,2 km|
+ maimo ĐÍCH ĐẾN / Đã đến 
+ gear Đích đến
+ tall Đích đến
+arrived||Lê Lợi
+ maimo ĐÍCH ĐẾN / Đã đến Lê Lợi
+ gear Đích đến
+ tall Đích đến
+arrived||Nguyễn Trường Tộ
+ maimo ĐÍCH ĐẾN / Đã đến Nguyễn Trường Tộ
+ gear Đích đến
+ tall Đích đến
+arrived||Cách Mạng Tháng Tám
+ maimo ĐÍCH ĐẾN / Đã đến Cách Mạng Tháng Tám
+ gear Đích đến
+ tall Đích đến
+arrived||Đường Nguyễn Thị Minh Khai
+ maimo ĐÍCH ĐẾN / Đã đến Đường Nguyễn Thị Minh Khai
+ gear Đích đến
+ tall Đích đến
+arrived||
+ maimo ĐÍCH ĐẾN / Đã đến 
+ gear Đích đến
+ tall Đích đến
+|150 m|Lê Lợi
+ maimo XEM BẢN ĐỒ 150 m / Lê Lợi
+ gear 150 m - Xem bản đồ
+ tall 150 m Xem bản đồ
+|150 m|Nguyễn Trường Tộ
+ maimo XEM BẢN ĐỒ 150 m / Nguyễn Trường Tộ
+ gear 150 m - Xem bản đồ
+ tall 150 m Xem bản đồ
+|150 m|Cách Mạng Tháng Tám
+ maimo XEM BẢN ĐỒ 150 m / Cách Mạng Tháng Tám
+ gear 150 m - Xem bản đồ
+ tall 150 m Xem bản đồ
+|150 m|Đường Nguyễn Thị Minh Khai
+ maimo XEM BẢN ĐỒ 150 m / Đường Nguyễn Thị Minh Khai
+ gear 150 m - Xem bản đồ
+ tall 150 m Xem bản đồ
+|150 m|
+ maimo XEM BẢN ĐỒ 150 m / 
+ gear 150 m - Xem bản đồ
+ tall 150 m Xem bản đồ
+|1,2 km|Lê Lợi
+ maimo XEM BẢN ĐỒ 1,2 km / Lê Lợi
+ gear 1,2 km - Xem bản đồ
+ tall 1,2 km Xem bản đồ
+|1,2 km|Nguyễn Trường Tộ
+ maimo XEM BẢN ĐỒ 1,2 km / Nguyễn Trường Tộ
+ gear 1,2 km - Xem bản đồ
+ tall 1,2 km Xem bản đồ
+|1,2 km|Cách Mạng Tháng Tám
+ maimo XEM BẢN ĐỒ 1,2 km / Cách Mạng Tháng Tám
+ gear 1,2 km - Xem bản đồ
+ tall 1,2 km Xem bản đồ
+|1,2 km|Đường Nguyễn Thị Minh Khai
+ maimo XEM BẢN ĐỒ 1,2 km / Đường Nguyễn Thị Minh Khai
+ gear 1,2 km - Xem bản đồ
+ tall 1,2 km Xem bản đồ
+|1,2 km|
+ maimo XEM BẢN ĐỒ 1,2 km / 
+ gear 1,2 km - Xem bản đồ
+ tall 1,2 km Xem bản đồ
+||Lê Lợi
+ maimo Lê Lợi / Lê Lợi
+ gear Lê Lợi
+ tall Lê Lợi
+||Nguyễn Trường Tộ
+ maimo Nguyễn Trường Tộ / Nguyễn Trường Tộ
+ gear Nguyễn Trường Tộ
+ tall Ng. Trường Tộ
+||Cách Mạng Tháng Tám
+ maimo Cách Mạng Tháng Tám / Cách Mạng Tháng Tám
+ gear Cách Mạng Tháng Tám
+ tall Cách Mạng Tháng Tám
+||Đường Nguyễn Thị Minh Khai
+ maimo Đường Nguyễn Thị Minh Khai / Đường Nguyễn Thị Minh Khai
+ gear N.Thị Minh Khai
+ tall Ng. Thị Minh Khai
+||
+ maimo  / 
+ gear 
+ tall 
