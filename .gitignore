@@ -1,0 +1,8 @@
+app/out/
+app/libs/*.jar
+*.keystore
+*.apk
+*.idsig
+*.osm.pbf
+tools/*
+!tools/phone.ps1

@@ -1,0 +1,3 @@
+* text=auto
+*.bin binary
+app/test/keep.txt text eol=lf
