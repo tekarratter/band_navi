@@ -92,7 +92,7 @@ mặt đồng hồ cho thiết bị Huawei, nối qua Bluetooth LE.
 - Chưa thấy ai báo đã cài được mặt tự làm trên Band 8 hay Band 9.
 
 Định dạng ảnh bên trong đã rõ (BGRA, nén các dãy cùng màu), nhưng phần bố cục thì chưa. Vì vậy chưa tạo được mặt mới
-từ đầu, chỉ thay được ảnh trong một mặt có sẵn mà mình có quyền sửa. Một công cụ thử làm việc này đã viết xong và
+từ đầu, chỉ thay được ảnh trong một mặt có sẵn mà mình có quyền sửa. Công cụ thử [huawei_face.py](../tools/huawei_face.py) làm việc này, đã
 chạy đúng trên máy tính với dữ liệu giả, chưa thử với mặt thật hay trên vòng. Hình bản đồ 194×368 nén còn khoảng 37 KB.
 
 Thứ tự thử: xem phiên bản HarmonyOS của vòng, cài một mặt gốc chưa sửa bằng Gadgetbridge, rồi mới cài mặt đã thay ảnh
